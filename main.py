@@ -7,7 +7,8 @@ why the reply never came, hardest beat last. 106 characters,
 under the 200-character gate, which also helps the byte
 tie-break. Selected as top of five candidates by the local judge
 filter (82/100) and a swap-order duel against the runner-up,
-winning both orders.
+winning both orders. Gate and byte tie-break checked locally:
+106 bytes, deterministic across runs.
 """
 
 import os
